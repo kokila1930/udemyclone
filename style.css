@@ -1,0 +1,143 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    font-family: 'gabarito',sans-serif;
+}
+.navbar{
+    padding: 10px;
+    padding-bottom: 8px;
+    display:flex;
+    justify-content: space-between;
+    border-bottom: solid black 1px;
+    align-items: center;
+    gap: 15px;
+}
+.navbar_title{
+    color: #a435f0;
+}
+.navbar1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    color:rgb(57, 55, 55);
+}
+.navbar2{
+    width: 40%;
+    padding:10px;
+    border: solid black 1px;
+    border-radius: 20px;
+    display: flex;
+}
+.searchbox{
+    width: 100%;
+    padding: 5px;
+    border: none
+}
+.navbar2 input:focus{
+    outline: none;
+}
+.navbar3{
+    color:rgb(57, 55, 55);
+    display: flex;
+    align-items: center;
+    gap:15px;
+}
+.navbar3 i{
+    font-size: larger;
+}
+.cat{
+    padding: 10px;
+    display: flex;
+    gap:25px;
+    justify-content: center;
+    border: solid black 1px;
+    color:rgb(57, 55, 55);
+}
+.cat h4:hover{
+    border: solid black 1px;
+    border-radius: 20px;
+    padding: 5px;
+    color: white;
+    background-color: #a435f0;
+    cursor: pointer;
+}
+.sales img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+    height: 50%;
+}
+.rec{
+    padding: 75px;
+}
+.rec_container{
+    padding-right: 20px;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap:8.5px;
+}
+.course{
+    padding-top: 20px;
+}
+.course img{
+    width:260px;
+    height: 190px;
+    border: solid black 1px;
+}
+.tre{
+    padding: 75px;
+}
+.tre_container{
+    padding-right: 20px;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap:8.5px;
+}
+.course img{
+    width:260px;
+    height: 190px;
+    border: solid black 1px;
+}
+.topics{
+    padding: 75px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+.top_container{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+.top_container p{
+    border: solid black 1px;
+    flex-grow: 1;
+    flex-basis: 25%;
+    padding: 10px;
+}
+.footer{
+    padding: 30px;
+    background-color: black;
+    color: white;
+}
+.footer1 p{
+    margin: 20px;
+}
+.footer1{
+    display: flex;
+    gap:10px;   
+}
+.footer2{
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
